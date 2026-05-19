@@ -1,0 +1,23 @@
+{
+  "name": "@freelanceflow/benchmark-agent",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/server.ts",
+    "start": "tsx src/server.ts",
+    "build": "tsc",
+    "benchmark": "tsx src/runner.ts",
+    "benchmark:smoke": "tsx src/runner.ts --smoke"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.13.0",
+    "@lucid-dreams/agent-kit": "^0.2.24",
+    "hono": "^4.10.0",
+    "zod": "^4.1.12",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0"
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "p99_max_latency_ms": 500,
+  "max_error_rate_percent": 1,
+  "min_rps": 50
+}
